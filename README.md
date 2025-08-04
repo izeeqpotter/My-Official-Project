@@ -1,0 +1,1 @@
+Here is a model to clean your data ant train it for machine learning. Its a JAMB(Joint Admission Matriculation Board) dataset (2024). I trained it to tell which student passed or failed,etc. Check it out for your own perusal.
